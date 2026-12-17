@@ -1,28 +1,26 @@
-# HR Analytics Dashboard | Power BI
-
+# HR Analytics & Employee Attrition Dashboard
 ## Project Overview
-The HR Analytics Dashboard is an interactive data analytics project developed using Microsoft Power BI.
-The main objective of this project is to analyze employee information, understand employee attrition, and identify workforce trends through interactive visualizations.
+This project focuses on analyzing employee data using Microsoft Power BI.
+The HR Analytics Dashboard provides insights into employee attrition, demographics, job roles, departments, and workforce trends through interactive visualizations.
 
-## Tools & Technologies
+## Tools Used
 - Microsoft Power BI
 - Microsoft Excel
-- Data Visualization
-- Data Analytics
 
-## Dataset
-The project uses an HR Analytics dataset containing employee-related information.
-The dataset includes:
-- Employee demographics
-- Gender and age
-- Education
+## Dataset Information
+The dataset contains 1470 employee records and 24 columns.
+It includes employee details such as:
+- Age
+- Gender
 - Department
 - Job Role
-- Employee Attrition
-- Job Satisfaction
+- Education Field
+- Attrition
 - Monthly Income
+- Job Satisfaction
+- Business Travel
 
-## Key Performance Indicators (KPIs)
+## Key Performance Indicators
 | KPI | Value |
 |---|---:|
 | Total Employees | 1470 |
@@ -32,34 +30,34 @@ The dataset includes:
 | Average Age | 37 |
 | Average Monthly Pay | 6503 |
 
-## Dashboard Features
-1. Employee distribution by Age Group and Gender.
-2. Attrition analysis by Age.
-3. Department-wise Attrition.
-4. Attrition Rate by Job Role.
-5. Job Satisfaction Rating.
-6. Employee distribution by Education Field.
-
 ## Dashboard Preview
-![HR Analytics Dashboard](Images/dashboard_preview.png)
+![HR Analytics Dashboard](Images/dashboard_preview.webp)
 
 ## Project Files
-- Dashboard: Power BI (.pbix) file.
-- Dataset: Excel (.xlsx) file.
-- Images: Dashboard screenshots.
-- Documentation: Project documentation.
+
+### Power BI Dashboard
+[Click Here to Open / Download Dashboard](Dashboard/HR_Analytics_Dashboard.pbix)
+
+### Excel Dataset
+[Click Here to Open / Download Dataset](Dataset/HR_Analytics_Dataset.xlsx)
+
+## Key Insights
+1. Analyzed employee attrition across different departments.
+2. Compared employee distribution by age and gender.
+3. Identified attrition trends across different job roles.
+4. Analyzed employee job satisfaction ratings.
+5. Examined employee distribution by education field.
 
 ## Key Learnings
-- Data cleaning and preparation.
-- Data visualization using Power BI.
-- Creating interactive dashboards.
-- Analyzing employee attrition.
-- Understanding HR business insights.
+- Data Cleaning and Preparation
+- Data Analysis
+- Data Visualization
+- Power BI Dashboard Development
+- HR Analytics
 
 ## Conclusion
-This project helped me understand how data analytics and visualization can be used to analyze employee information and identify workforce trends.
-It also improved my practical knowledge of Microsoft Power BI and data analysis.
+This project helped me gain practical knowledge of data analytics using Power BI and Excel.
+It demonstrates how interactive dashboards can be used to analyze employee data and understand workforce trends.
 
----
 **Project Category:** Data Analytics
-**Tool:** Microsoft Power BI
+**Tools:** Power BI, Microsoft Excel
